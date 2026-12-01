@@ -24,8 +24,12 @@
   <img src="https://komarev.com/ghpvc/?username=ChamudithaJayasanka&label=PROFILE%20VIEWS&color=FACC15&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<!-- ================= ANIMATED 8-BIT LOADER DIVIDER ================= -->
-<img src="./assets/pixel-loader.svg" width="100%" alt="Animated multi-color 8-bit walking robot portfolio progress divider" />
+<!-- ================= SRI LANKA & UK FLAGS ================= -->
+<p align="center">
+  <img src="./assets/flags/sri-lanka-flag.png" height="62" alt="Sri Lanka Flag" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/flags/uk-flag.png" height="62" alt="United Kingdom Flag" />
+</p>
 
 </div>
 
