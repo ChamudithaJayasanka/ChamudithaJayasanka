@@ -135,37 +135,7 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-<table width="100%" border="0" cellspacing="0" cellpadding="10">
-  <tr>
-    <td width="24%" align="right"><strong>Languages</strong></td>
-    <td width="76%" align="left">
-      <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=EF4444" alt="Java" />
-      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3B82F6" alt="Python" />
-      <img src="https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=A855F7" alt="PHP" />
-    </td>
-  </tr>
-  <tr>
-    <td width="24%" align="right"><strong>Web &amp; Databases</strong></td>
-    <td width="76%" align="left">
-      <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=EF4444" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=3B82F6" alt="CSS3" />
-      <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=FACC15" alt="MySQL" />
-      <img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=openjdk&logoColor=F43F5E" alt="JDBC" />
-    </td>
-  </tr>
-  <tr>
-    <td width="24%" align="right"><strong>Testing &amp; Tools</strong></td>
-    <td width="76%" align="left">
-      <img src="https://img.shields.io/badge/JUnit-0D1117?style=for-the-badge&logo=junit5&logoColor=F43F5E" alt="JUnit" />
-      <img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=A855F7" alt="Playwright" />
-      <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=EF4444" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FACC15" alt="GitHub" />
-    </td>
-  </tr>
-</table>
-
+  <img src="./assets/tech-stack.svg" width="100%" alt="Chamuditha Jayasanka — Categorized Multi-Color Neon Tech Stack (Java, JavaScript, Python, PHP, HTML5, CSS3, MySQL, JDBC, JUnit, Playwright, Git, GitHub)" />
 </div>
 
 ---
