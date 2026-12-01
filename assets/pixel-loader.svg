@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 900 80" fill="none" role="img" aria-label="Animated multi-color 8-bit walking robot portfolio progress divider">
+  <defs>
+    <!-- Multi-Color Neon Spectrum -->
+    <linearGradient id="neonBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="25%" stop-color="#F43F5E"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="75%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softNeon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Segmented Neon Track Pattern -->
+    <pattern id="trackSegments" width="24" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="18" height="2" fill="#A855F7" fill-opacity="0.7"/>
+      <rect x="0" y="2" width="18" height="5" fill="#1E1B4B"/>
+      <rect x="18" y="0" width="6" height="7" fill="#0D1117"/>
+    </pattern>
+  </defs>
+
+  <!-- Dark GitHub-Matching Strip Background with Multi-Color Border -->
+  <rect x="0.75" y="0.75" width="898.5" height="78.5" rx="8" fill="#0D1117" stroke="url(#neonBar)" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Top-Left HUD: LOADING PORTFOLIO + 12-Block Multi-Color Progress Bar -->
+  <g font-family="'Courier New', 'Lucida Console', Monaco, monospace">
+    <text x="20" y="23" fill="url(#neonBar)" font-size="11" font-weight="700" letter-spacing="1.4">LOADING PORTFOLIO</text>
+
+    <!-- Progress Bar Frame -->
+    <rect x="182" y="12" width="164" height="14" rx="2" fill="#070815" stroke="#312E81" stroke-width="1.2"/>
+
+    <!-- 12 Progress Blocks transitioning Red -> Rose -> Blue -> Purple -> Yellow -->
+    <g filter="url(#softNeon)">
+      <rect x="186" y="15" width="10" height="8" fill="#EF4444" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.067" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="199" y="15" width="10" height="8" fill="#EF4444" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.147" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="212" y="15" width="10" height="8" fill="#F43F5E" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.226" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="225" y="15" width="10" height="8" fill="#F43F5E" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.305" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="238" y="15" width="10" height="8" fill="#EC4899" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.385" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="251" y="15" width="10" height="8" fill="#3B82F6" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.464" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="264" y="15" width="10" height="8" fill="#3B82F6" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.543" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="277" y="15" width="10" height="8" fill="#8B5CF6" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.623" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="290" y="15" width="10" height="8" fill="#A855F7" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.702" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="303" y="15" width="10" height="8" fill="#A855F7" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.781" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="316" y="15" width="10" height="8" fill="#FACC15" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.861" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="329" y="15" width="10" height="8" fill="#FDE047" opacity="0.15">
+        <animate attributeName="opacity" values="0.15;1" keyTimes="0;0.940" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Subtle Top-Right Status Label -->
+    <text x="880" y="23" text-anchor="end" fill="#94A3B8" font-size="10" font-weight="700" letter-spacing="1.2">NEON ENGINE // ACTIVE</text>
+  </g>
+
+  <!-- Bottom Segmented Pixel Track -->
+  <rect x="20" y="65" width="860" height="7" fill="url(#trackSegments)"/>
+
+  <!-- 12 Glowing Multi-Color Pixel Orbs (Red, Rose, Blue, Purple, Yellow) -->
+  <g filter="url(#dotGlow)">
+    <g>
+      <rect x="90" y="51" width="6" height="6" fill="#EF4444"/>
+      <rect x="92" y="53" width="2" height="2" fill="#FECACA"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.067" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="156" y="51" width="6" height="6" fill="#F43F5E"/>
+      <rect x="158" y="53" width="2" height="2" fill="#FECDD3"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.147" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="222" y="51" width="6" height="6" fill="#3B82F6"/>
+      <rect x="224" y="53" width="2" height="2" fill="#BFDBFE"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.226" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="288" y="51" width="6" height="6" fill="#A855F7"/>
+      <rect x="290" y="53" width="2" height="2" fill="#E9D5FF"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.305" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="354" y="51" width="6" height="6" fill="#FACC15"/>
+      <rect x="356" y="53" width="2" height="2" fill="#FEF9C3"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.385" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="420" y="51" width="6" height="6" fill="#EF4444"/>
+      <rect x="422" y="53" width="2" height="2" fill="#FECACA"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.464" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="486" y="51" width="6" height="6" fill="#F43F5E"/>
+      <rect x="488" y="53" width="2" height="2" fill="#FECDD3"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.543" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="552" y="51" width="6" height="6" fill="#3B82F6"/>
+      <rect x="554" y="53" width="2" height="2" fill="#BFDBFE"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.623" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="618" y="51" width="6" height="6" fill="#A855F7"/>
+      <rect x="620" y="53" width="2" height="2" fill="#E9D5FF"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.702" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="684" y="51" width="6" height="6" fill="#FACC15"/>
+      <rect x="686" y="53" width="2" height="2" fill="#FEF9C3"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.781" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="750" y="51" width="6" height="6" fill="#F43F5E"/>
+      <rect x="752" y="53" width="2" height="2" fill="#FECDD3"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.861" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="816" y="51" width="6" height="6" fill="#FACC15"/>
+      <rect x="818" y="53" width="2" height="2" fill="#FEF9C3"/>
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.940" calcMode="discrete" dur="8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Animated 8-Bit Multi-Color Neon Robot Walking Across the Track -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="16 33" to="848 33" dur="8s" repeatCount="indefinite"/>
+
+    <!-- Subtle Vertical Walk Bob -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" keyTimes="0;0.5;1" dur="0.4s" repeatCount="indefinite"/>
+
+      <!-- Antenna -->
+      <rect x="11" y="0" width="3" height="3" fill="#FACC15"/>
+      <rect x="11" y="3" width="3" height="3" fill="#F43F5E"/>
+
+      <!-- Robot Head (cycles through Red, Rose, Blue, Purple, Yellow) -->
+      <rect x="4" y="6" width="18" height="12" fill="#A855F7">
+        <animate attributeName="fill" values="#EF4444;#F43F5E;#3B82F6;#A855F7;#FACC15;#EF4444" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="2" y="9" width="2" height="6" fill="#6D28D9"/>
+      <rect x="22" y="9" width="2" height="6" fill="#6D28D9"/>
+
+      <!-- Dark Visor & Glowing Yellow Pixel Eyes -->
+      <rect x="7" y="9" width="13" height="6" fill="#0F172A"/>
+      <rect x="10" y="11" width="3" height="3" fill="#FACC15"/>
+      <rect x="16" y="11" width="3" height="3" fill="#FACC15"/>
+
+      <!-- Robot Torso & Chest Core -->
+      <rect x="6" y="19" width="14" height="8" fill="#3B82F6">
+        <animate attributeName="fill" values="#F43F5E;#3B82F6;#A855F7;#FACC15;#EF4444;#F43F5E" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="11" y="21" width="4" height="4" fill="#FEF08A"/>
+      <!-- Forward Arm -->
+      <rect x="20" y="20" width="3" height="5" fill="#F43F5E"/>
+      <!-- Back Arm -->
+      <rect x="3" y="20" width="3" height="5" fill="#6D28D9"/>
+
+      <!-- Walking Legs Frame A -->
+      <g>
+        <rect x="7" y="27" width="4" height="5" fill="#A855F7"/>
+        <rect x="15" y="27" width="4" height="4" fill="#3B82F6"/>
+        <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="0.4s" repeatCount="indefinite"/>
+      </g>
+      <!-- Walking Legs Frame B -->
+      <g opacity="0">
+        <rect x="8" y="27" width="4" height="4" fill="#3B82F6"/>
+        <rect x="14" y="27" width="4" height="5" fill="#A855F7"/>
+        <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="0.4s" repeatCount="indefinite"/>
+      </g>
+    </g>
+  </g>
+</svg>
