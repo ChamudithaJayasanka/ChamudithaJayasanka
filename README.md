@@ -67,10 +67,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/My-Cinemax-Web-Project">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/cinemax-static.png">
-          <img src="./assets/projects/cinemax.gif" width="100%" alt="Cinemax Web Project Preview">
-        </picture>
+        <img src="./assets/projects/cinemax-neon.png" width="100%" alt="Cinemax Web Project Preview">
       </a>
       <br/><br/>
       <strong>🎬 <a href="https://github.com/ChamudithaJayasanka/My-Cinemax-Web-Project">Cinemax</a></strong>
@@ -85,10 +82,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/NewWeatherApp">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/weather-static.png">
-          <img src="./assets/projects/weather.gif" width="100%" alt="Weather Forecast App Preview">
-        </picture>
+        <img src="./assets/projects/weather-neon.png" width="100%" alt="Weather Forecast App Preview">
       </a>
       <br/><br/>
       <strong>🌦️ <a href="https://github.com/ChamudithaJayasanka/NewWeatherApp">Weather Forecast App</a></strong>
@@ -105,10 +99,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/Web-Development-Project">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/ecommerce-static.png">
-          <img src="./assets/projects/ecommerce.gif" width="100%" alt="E-Commerce Storefront Preview">
-        </picture>
+        <img src="./assets/projects/ecommerce-neon.png" width="100%" alt="E-Commerce Storefront Preview">
       </a>
       <br/><br/>
       <strong>🛒 <a href="https://github.com/ChamudithaJayasanka/Web-Development-Project">E-Commerce Storefront</a></strong>
@@ -123,7 +114,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/New_Banking_System_Project">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B0764,100:F43F5E&height=180&text=Banking%20System&fontColor=FACC15&fontSize=34&fontAlignY=45&desc=Core%20Account%20Management%20%26%20Transactions&descColor=F8FAFC&descSize=15&descAlignY=66" width="100%" alt="Banking System Preview Banner">
+        <img src="./assets/projects/banking-neon.png" width="100%" alt="Banking System Project Preview">
       </a>
       <br/><br/>
       <strong>🏦 <a href="https://github.com/ChamudithaJayasanka/New_Banking_System_Project">Banking System</a></strong>
