@@ -54,10 +54,7 @@
 
 </td>
     <td width="38%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-me-static.png">
-        <img src="./assets/about-me.gif" width="280" alt="Animated developer character illustration at a laptop with glowing circuits">
-      </picture>
+      <img src="./assets/about-me-neon.png" width="100%" alt="Developer character illustration at a laptop with multi-color red, rose, blue, purple, and yellow neon circuits">
     </td>
   </tr>
 </table>
