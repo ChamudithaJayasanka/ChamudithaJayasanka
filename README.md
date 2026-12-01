@@ -1,42 +1,31 @@
 <div align="center">
 
-<!-- ================= HERO BANNER ================= -->
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/chamuditha-banner-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/chamuditha-github-banner.png">
-  <source media="(max-width: 600px)" srcset="assets/chamuditha-banner-mobile.gif">
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/chamuditha-banner-animated.gif">
-  <img src="assets/chamuditha-github-banner.png" width="100%" alt="Chamuditha Jayasanka — Full-Stack Web & Software Developer Banner">
-</picture>
+<!-- ================= ANIMATED 8-BIT RETRO HERO BANNER ================= -->
+<a href="https://github.com/ChamudithaJayasanka">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Chamuditha Jayasanka — 8-Bit Retro Night-City Developer Banner" />
+</a>
 
 <br/><br/>
 
-<!-- ================= TYPING SVG HEADER ================= -->
-<a href="https://github.com/ChamudithaJayasanka">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=00D8FF&center=true&vCenter=true&width=860&height=45&lines=Hi%2C+I'm+Chamuditha+Jayasanka+%F0%9F%91%8B+%7C+Full-Stack+Web+%26+Software+Developer" alt="Typing SVG: Hi, I'm Chamuditha Jayasanka | Full-Stack Web & Software Developer" />
-</a>
-
-<br/>
-
-<!-- ================= SOCIAL & CTA BUTTONS ================= -->
+<!-- ================= RETRO SOCIAL & ACTION BAR ================= -->
 <p>
   <a href="https://www.linkedin.com/in/chamuditha-jayasanka-726872411/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D8FF" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ChamudithaJayasanka?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=00D8FF" alt="GitHub Repositories" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=00D8FF" alt="LinkedIn Connect" />
   </a>
   &nbsp;
   <a href="mailto:jayasankachamuditha5@gmail.com">
-    <img src="https://img.shields.io/badge/Email%20Me-0D1117?style=for-the-badge&logo=gmail&logoColor=00D8FF" alt="Email Me" />
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-00D8FF?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=00D8FF" alt="Email Contact" />
   </a>
+  &nbsp;
+  <a href="https://github.com/ChamudithaJayasanka?tab=repositories">
+    <img src="https://img.shields.io/badge/PORTFOLIO-REPOSITORIES-7C3AED?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=FFFFFF" alt="Portfolio Repositories" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=ChamudithaJayasanka&label=PROFILE%20VIEWS&color=00D8FF&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/neon-divider-static.png">
-  <img src="assets/neon-divider.gif" width="100%" alt="Neon cyan divider">
-</picture>
+<!-- ================= ANIMATED 8-BIT LOADER DIVIDER ================= -->
+<img src="./assets/pixel-loader.svg" width="100%" alt="Animated 8-bit walking robot portfolio progress divider" />
 
 </div>
 
@@ -54,20 +43,20 @@
   "role": "BSc (Hons) Computer Science Undergraduate",
   "university": "University of Wolverhampton (CINEC Campus)",
   "location": "Sri Lanka 🇱🇰",
-  "focus": [
-    "Full-Stack Web",
+  "focusAreas": [
+    "Full-Stack Web Development",
     "Software Engineering",
     "Database Systems"
   ],
-  "aim": "Seeking Software Engineering Internships"
+  "openTo": "Software Engineering Internships"
 }
 ```
 
 </td>
     <td width="38%" align="center" valign="middle">
       <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="assets/about-me-static.png">
-        <img src="assets/about-me.gif" width="280" alt="Animated developer character illustration at a laptop with glowing circuits">
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-me-static.png">
+        <img src="./assets/about-me.gif" width="280" alt="Animated developer character illustration at a laptop with glowing circuits">
       </picture>
     </td>
   </tr>
@@ -82,8 +71,8 @@
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/My-Cinemax-Web-Project">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/cinemax-static.png">
-          <img src="assets/projects/cinemax.gif" width="100%" alt="Cinemax Web Project Preview">
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/cinemax-static.png">
+          <img src="./assets/projects/cinemax.gif" width="100%" alt="Cinemax Web Project Preview">
         </picture>
       </a>
       <br/><br/>
@@ -100,8 +89,8 @@
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/NewWeatherApp">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/weather-static.png">
-          <img src="assets/projects/weather.gif" width="100%" alt="Weather Forecast App Preview">
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/weather-static.png">
+          <img src="./assets/projects/weather.gif" width="100%" alt="Weather Forecast App Preview">
         </picture>
       </a>
       <br/><br/>
@@ -120,8 +109,8 @@
     <td width="50%" valign="top">
       <a href="https://github.com/ChamudithaJayasanka/Web-Development-Project">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/ecommerce-static.png">
-          <img src="assets/projects/ecommerce.gif" width="100%" alt="E-Commerce Storefront Preview">
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/ecommerce-static.png">
+          <img src="./assets/projects/ecommerce.gif" width="100%" alt="E-Commerce Storefront Preview">
         </picture>
       </a>
       <br/><br/>
