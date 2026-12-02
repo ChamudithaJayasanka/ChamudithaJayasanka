@@ -138,6 +138,12 @@
   <img src="./assets/tech-stack.svg" width="100%" alt="Chamuditha Jayasanka — Categorized Multi-Color Neon Tech Stack (Java, JavaScript, Python, PHP, HTML5, CSS3, MySQL, JDBC, JUnit, Playwright, Git, GitHub)" />
 </div>
 
+### ⚡ Frameworks, Systems &amp; More
+
+<div align="center">
+  <img src="./assets/tech-stack-more.svg" width="100%" alt="Chamuditha Jayasanka — Additional Frameworks & Systems Board (React, Node.js, TypeScript, Tailwind CSS, C++, C#, Spring Boot, Docker)" />
+</div>
+
 ---
 
 ## 📊 GitHub Analytics
