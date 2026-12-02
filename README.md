@@ -149,26 +149,14 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-<table width="100%" border="0" cellspacing="0" cellpadding="8">
-  <tr>
-    <td width="54%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=ChamudithaJayasanka&show_icons=true&theme=tokyonight&title_color=F43F5E&icon_color=FACC15&border_color=F43F5E&bg_color=0D1117&hide_border=false" width="100%" alt="Chamuditha's GitHub Stats" />
-    </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChamudithaJayasanka&layout=compact&theme=tokyonight&title_color=A855F7&border_color=A855F7&bg_color=0D1117&hide_border=false" width="100%" alt="Chamuditha's Top Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=ChamudithaJayasanka&theme=tokyonight&ring=3B82F6&fire=EF4444&currStreakLabel=FACC15&border=A855F7&background=0D1117" alt="Chamuditha's GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
+  <img src="./assets/github-stats.svg" width="100%" alt="Chamuditha's GitHub Stats and Top Languages" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=ChamudithaJayasanka&theme=tokyonight&ring=3B82F6&fire=EF4444&currStreakLabel=FACC15&currStreakNum=F43F5E&sideNums=3B82F6&sideLabels=E2E8F0&dates=A855F7&border=A855F7&background=0D1117" alt="Chamuditha's GitHub Streak" />
 </div>
+
+<br/>
 
 <!-- ================= GLOWING MULTI-COLOR NEON WAVE FOOTER ================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF4444,25:F43F5E,50:A855F7,75:3B82F6,100:FACC15&height=120&section=footer&text=Let%27s%20connect%20%26%20build%20something%20amazing!&fontSize=20&fontColor=FFFFFF&fontAlignY=68&animation=twinkling" width="100%" alt="Let's connect and build something amazing!" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Let's connect and build something amazing!" />
 </div>
